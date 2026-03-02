@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #2b0a3d, #4b0082);
+  color: white;
+}
+
+.app-container {
+  width: 1470px;
+  min-height: 100vh;
+  padding: 70px;
+  box-sizing: border-box;
+}
+
+.section {
+  margin-top: 70px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+button {
+  background: #9b5cff;
+  border: 1px solid #ffffff;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex; 
+}
+
+button:hover {
+  background: #b97aff; 
+}
+
+.header {
+  width: 100%;
+  background: #1a002a;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  text-align: center;
+}
